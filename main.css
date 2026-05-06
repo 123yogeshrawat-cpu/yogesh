@@ -1,0 +1,16 @@
+*{
+margin:0px;
+padding:0px;
+box-sizing:border-box;
+font-family:arial,"arial black",verdana;
+}
+
+body{
+background:black;
+color:white;
+}
+
+a:link{color:white;text-decoration:none;background:rgba(26, 185, 189,0.10);padding:10px;display:block;width:200px;}
+a:visited{color:white;}
+a:hover{}
+a:active{}
